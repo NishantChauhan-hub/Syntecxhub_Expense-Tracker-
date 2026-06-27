@@ -1,0 +1,29 @@
+:root {
+  --ink: #1a1a2e;
+  --ink2: #16213e;
+  --amber: #f5a623;
+  --amber-glow: #ffd580;
+  --teal: #0acf97;
+  --red-soft: #ff6b6b;
+  --txt: #e8e8f0;
+  --txt-muted: #8888aa;
+  --card-bg: #1e1e3a;
+  --card-border: #2a2a50;
+  --radius-lg: 16px;
+  --radius-sm: 8px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--ink);
+  color: var(--txt);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+}
+
+button { font-family: inherit; cursor: pointer; }
+input, select { font-family: inherit; }
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-thumb { background: var(--card-border); border-radius: 4px; }
